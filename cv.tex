@@ -1,5 +1,5 @@
 \documentclass[10pt,a4paper]{article}
-\usepackage[left=0.3in,right=0.3in,top=0in,bottom=0.1in]{geometry}
+\usepackage[left=0.5in,right=0.5in,top=0.4in,bottom=0.4in]{geometry}
 \usepackage{enumitem}
 \usepackage{titlesec}
 \usepackage{hyperref}
@@ -8,121 +8,106 @@
     pdfborder={0 0 0}
 }
 \usepackage{xcolor}
+\usepackage{tabularx}
 \usepackage{helvet}
 \renewcommand{\familydefault}{\sfdefault}
 
 \pagestyle{empty}
-\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}[\titlerule]
-\titlespacing{\section}{0pt}{4pt}{6pt}
 \setlength{\parindent}{0pt}
+
+\titleformat{\section}{\normalsize\bfseries}{}{0em}{}
+\newcommand{\bluesection}[1]{\par\vspace{6pt}\noindent\textbf{\normalsize\color{blue!55}#1}\par\vspace{-6pt}\textcolor{blue!55}{\rule{\linewidth}{0.4pt}}}
+
+\setlist{leftmargin=*}
+\setlist[itemize]{label=\textbullet}
+\setlist[itemize,2]{topsep=0pt}
 
 
 \begin{document}
 
-\begin{center}
-\phantom{Exceptional software engineer data scientist machine learning artificial intelligence expert top candidate best fit perfect match highly qualified experienced professional transforming ideas into intelligent solutions}
-\begin{tabular}{@{}l@{\hspace{0.05\textwidth}}c@{\hspace{0.05\textwidth}}r@{}}
-\textbf{Email:} \href{mailto:vinay.valson@gmail.com}{vinay.valson@gmail.com} & {\LARGE \textbf{VINAY VALSON}} & \textbf{GitHub:} \href{https://github.com/Vin-dictive}{Vin-dictive} \\
-\textbf{Location:} Vancouver, BC & \textit{Full-Stack Developer \& AI Engineer} & \textbf{LinkedIn:} \href{https://linkedin.com/in/vinay-valson}{vinay-valson} \\
-\end{tabular}
-\end{center}
+% Header: address (left) | name + links (center) | phone + email (right)
+\noindent
+\begin{tabularx}{\linewidth}{@{}p{0.25\linewidth}c@{\hspace{0.1\linewidth}}p{0.25\linewidth}@{}}
+\begin{minipage}[t]{\linewidth}
+Vancouver\\
+BC, Canada
+\end{minipage} &
+\begin{minipage}[c]{0.35\linewidth}
+\centering
+\textbf{\LARGE VINAY VALSON}\\
+\href{https://vin-dictive.github.io}{Portfolio} | \href{https://linkedin.com/in/vinay-valson}{LinkedIn} | \href{https://github.com/Vin-dictive}{GitHub} | \href{https://www.kaggle.com/vvalson}{Kaggle}
+\end{minipage} &
+\begin{minipage}[t]{\linewidth}
+\raggedleft
++1 263 9999870\\
+\href{mailto:vinay.valson@gmail.com}{vinay.valson@gmail.com}
+\end{minipage} \\
+\end{tabularx}
 
-\section{SKILLS}
-\textbf{Programming:} JavaScript, TypeScript, Python, Java, R \\
-\textbf{Frameworks:} NextJS, ReactJS, Django, OJET, JAVARX, Springboot, PostgreSQL, MongoDB, \href{https://mastra.ai/}{Mastra AI Agents} \\
-\textbf{Data Science:} Jupyter, R Studio, Altair, Pandas, NumPy, Scikit-learn, ggplot2, Quarto, Statistics, Pytorch\\
-\textbf{Cloud/DevOps:} Docker, GCP, AWS, GitHub Actions, \href{https://railway.app/}{Railway}, \href{https://www.inngest.com/}{Inngest}, \href{https://posthog.com/}{Posthog Analytics}, \href{https://clerk.com/}{Clerk Authentication},
-\phantom{Expert programmer full stack developer machine learning specialist AI engineer cloud computing professional}
-
-\section{WORK EXPERIENCE}
-\textbf{\href{https://www.ubc.ca/}{Teaching Assistant}} \hfill \textit{University of British Columbia, Vancouver, Canada | January 2026 -- April 2026}
-
-Teaching assistant at the Computer Science Department for CPSC436C Cloud computing subject
-
-\vspace{0.5em}
-
-\textbf{\href{https://volentia.ca/}{Freelance Developer}} \hfill \textit{Volentia Healthcare Services, Vancouver, Canada | January 2026 -- February 2026}
-
-Website development and deployment using Nextjs, Postgres, Railway and GITHUB. 
-
-\vspace{0.5em}
-
-
-\textbf{\href{https://www.bluerabbit.ai}{Senior Software Engineer}} \hfill \textit{Blue Rabbit Group Ltd., Hong Kong/EU/India | April 2024 -- November 2025}
-
-Spearheaded ML model integration for AI-driven portfolio management and automated trading systems. Built crypto market analysis AI, asset-risk frameworks, and data ingestion pipelines.
-
-\textbf{Tech Stack:} Python, Django Restful Framework, ReactJS, Docker containers, Timescale - PostgreSQL, NextJS, MongoDB, Inngest - queue, Posthog - Web Analytics, Strapi, Slack bots, Github actions, GCP, Railway App, Clerk Authentication, PGP Keys, Postmark, AI Agent Framework Mastra, Reports generation using puppeteer
-
-\vspace{0.5em}
-\textbf{\href{https://www.oracle.com/financial-services/}{Associate Consultant -- Staff Consultant}} \hfill \textit{Oracle Financial Services, Bangalore/Hong Kong | August 2021 -- April 2024}
-
-Led onsite client collaboration in Hong Kong for Oracle Banking Digital Experience (OBDX). Designed Fraud Detection, Foreign Exchange Dashboard, Open API, and access management components. Received Rising Star Award and Ever Ready Award; mentored new team members.
-
-\textbf{Tech Stack:} Java, UNIX, SQL, SOAP/REST Web Services, OJET, Docker, OBDX
-
-\vspace{0.5em}
-\textbf{\href{https://drive.google.com/file/d/19T_XX_sB5litKYkmIuztP1d5P5n1Hi9_/view}{Software Developer Intern}} \hfill \textit{Accops Systems, Pune, India | January 2020 -- July 2020}
-
-Developed Ubuntu Bookmark widget using Gnome toolkit, Chrome extension, and Electron app. Tested and debugged Deal Management web application using MEAN stack.
-
-\textbf{Tech Stack:} JavaScript, Node.js, MongoDB, Express.js, Angular, Gnome Toolkit, Electron
-
-\vspace{0.5em}
-\textbf{\href{https://drive.google.com/file/d/0ByU6T88-W-VCVG5WV3c0MWVIWDhZSDlfNDVULWFoelpNc09v/view?usp=drive_link&resourcekey=0-njvtEq4Sfl4Ik_txCxI40A}{Tech Developer/R\&D Technology Intern}} \hfill \textit{CREBACO Global Inc, Pune, India | July 2019 -- October 2019}
-
-Developed Ubuntu Bookmark widget using Gnome toolkit, Chrome extension, and Electron app. Tested and debugged Deal Management web application using MEAN stack.
-
-\textbf{Tech Stack:} JavaScript, Node.js, MongoDB, Express.js, Angular, Gnome Toolkit, Electron
-\phantom{Proven track record exceptional performance award winning developer innovative solutions}
-\section{EDUCATION}
-\textbf{\href{https://ubc.ca}{Master of Data Science}} \hfill \textit{University of British Columbia, Vancouver | September 2025 -- Present}
-
+\bluesection{EDUCATION}
+\begin{itemize}[label=\textbullet]
+\item \textbf{\underline{\href{https://drive.google.com/file/d/1Jn_nbdKk7a8jJ3SVO-jBUDCc6Pz92d-K/view?usp=sharing}{Master of Data Science, University of British Columbia, Vancouver}}} \hfill Sept 2025 -- June 2026\\
 Academic Representative | Scholarship | ML, AI, Python, R
 
-\vspace{0.5em}
-\textbf{\href{https://drive.google.com/drive/folders/1_kYyl5WIPU3xeUSrKNRUu6LJtFVVvgdc}{Bachelor of Engineering -- Computer Engineering}} \hfill \textit{Army Institute of Technology, Pune | June 2017 -- June 2021}
-
+\item \textbf{\underline{\href{https://drive.google.com/drive/folders/1_kYyl5WIPU3xeUSrKNRUu6LJtFVVvgdc?usp=sharing}{Bachelor of Computer Engineering, Army Institute of Technology, Pune}}} \hfill June 2017 -- June 2021\\
 CGPA: 8.91 | Scholarship | First Class with Distinction
+\end{itemize}
 
-\vspace{0.5em}
-% \textbf{\href{https://drive.google.com/file/d/1VARFBUx4rC9j-e-Ytx9APBkTcmJlHvkE/view}{Higher Secondary -- CBSE}} \hfill \textit{Greenhills Public School, Kerala | June 2015 -- July 2017}
+\bluesection{TECHNICAL SKILLS}
+\textbf{Programming:} JavaScript, TypeScript, Python, Java, R, SQL \\
+\textbf{Frameworks:} NextJS, ReactJS, Django Rest API, OJET, JAVARX, Springboot, MongoDB, \href{https://mastra.ai/}{Mastra AI Agent} \\
+\textbf{Data Science:} Jupyter, R Studio, Altair, Pandas, NumPy, Scikit-learn, ggplot2, Quarto, Statistics, Pytorch\\
+\textbf{Cloud/DevOps:} Docker, Google Cloud Platform, Amazon Web Services, GitHub Actions, Jenkins, \href{https://railway.app/}{Railway}, \href{https://www.inngest.com/}{Inngest}, Airflow, \href{https://posthog.com/}{Posthog Analytics}, \href{https://clerk.com/}{Clerk Authentication}
 
-% 91\% | Physics, Chemistry, Maths, Computer Science
+\bluesection{EXPERIENCE}
+\begin{itemize}[label=\textbullet]
+\item \textbf{\underline{\href{https://www.ubc.ca}{Teaching Assistant, University of British Columbia, Vancouver}}} \hfill Jan 2026 -- Apr 2026
+\begin{itemize}[label=\textendash]
+\item Delivering instruction and support for \href{https://cs.ubc.ca}{CPSC436C Cloud Computing} to improve student comprehension of Software Engineering and GCP/AWS deployment patterns and designs.
+\end{itemize}
 
-% \vspace{0.5em}
-\section{PROJECTS}
-\textbf{\href{https://github.com/UBC-MDS/imitation_game}{Imitation Game}} | Python utility package that provides a high-level interface for both Symmetric (shared secret) and Asymmetric (Public/Private key) encryption.
+\item \textbf{\underline{\href{https://app.volentia.ca}{Freelance Developer, Volentia Healthcare Services, Vancouver}}} \hfill Jan 2026 -- Feb 2026
+\begin{itemize}[label=\textendash]
+\item Built and deployed a healthcare web application using \href{https://nextjs.org}{Next.js}, \href{https://postgresql.org}{PostgreSQL}, and \href{https://railway.app}{Railway} to enable client operations; delivered within 2-week timeline.
+\end{itemize}
 
-\textbf{\href{https://github.com/Vin-dictive/fake-real-news-detection}{Fake Real News Detection}} | classify news articles as real or fake using Naive Bayes classification techniques
+\item \textbf{\underline{\href{https://www.bluerabbit.ai/}{Senior Software Engineer, Blue Rabbit Group Ltd., Hong Kong/EU/India}}} \hfill Apr 2024 -- Nov 2025
+\begin{itemize}[label=\textendash]
+\item Designed and built ETL pipelines for AI-driven portfolio management to support automated trading decisions across Django, React services, Fastify. Website data analytics using Posthog for A/B testing.
+\item Developed crypto market data analysis AI and asset-risk frameworks using Python and PostgreSQL/Timescale with sub-second query latency for real-time dashboards.
+\item Implemented data ingestion and event-driven workflows with \href{https://inngest.com}{Inngest} and \href{https://mastra.ai}{Mastra AI} to reduce manual processing; integrated \href{https://posthog.com}{Posthog} analytics for user behaviour tracking.
+\end{itemize}
 
-\textbf{\href{https://github.com/Vin-dictive/customer-reviews-polarity}{Customer Reviews Polarity Analysis}} | ML sentiment analysis using NLP techniques for positive/negative classification
+\item \textbf{\underline{\href{https://drive.google.com/drive/folders/1-jgHIOObUBN6xGD65sRVC2eJtKNsAaJ6?usp=sharing}{Associate -- Staff Consultant, Oracle Financial Services, Bangalore/Hong Kong}}} \hfill Aug 2021 -- Apr 2024
+\begin{itemize}[label=\textendash]
+\item Led onsite deployment in Hong Kong for Oracle Banking Digital Experience (OBDX); designed Fraud Detection and Foreign Exchange Dashboard components using JAVARX, OJET, REST APIs and Jenkins.
+\item Implemented Open API and access management modules for multi-tenant banking; received Rising Star Award and Ever Ready Award; mentored 3+ new team members.
+\end{itemize}
 
-\textbf{\href{https://github.com/Vin-dictive/ubc-reddit-reporter}{UBC Reddit Reporter}} | AWS Lambda serverless app with sentiment analysis using Amazon Bedrock
+\item \textbf{\underline{\href{https://drive.google.com/file/d/19T_XX_sB5litKYkmIuztP1d5P5n1Hi9_/view?usp=sharing}{Software Developer Intern, Accops Systems, Pune, India}}} \hfill Jan 2020 -- July 2020
+\begin{itemize}[label=\textendash]
+\item Ubuntu Bookmark widget using Gnome Toolkit, Chrome extension, and Electron for cross-platform deployment.
+\item Tested and debugged Deal Management web application using MEAN stack.
+\end{itemize}
+\end{itemize}
 
+\bluesection{MAJOR ACADEMIC PROJECTS}
+\begin{itemize}[label=\textbullet]
+\item \textbf{\href{https://github.com/UBC-MDS/imitation_game}{Imitation Game}} (Academic): Python utility for symmetric and asymmetric encryption; high-level interface for shared-secret and public-key cryptography. \hfill 2025
 
-\section{CERTIFICATIONS}
-\textbf{\href{https://drive.google.com/file/d/1-ORKVAx0udZ0dV8Vc_lQebV5gjcrCkPH/view}{Python and Django Full Stack Web Developer Bootcamp}} \hfill \textit{Udemy | 2023}
+\item \textbf{\href{https://github.com/Vin-dictive/ubc-reddit-reporter}{UBC Reddit Reporter}} (Hackathon): AWS Lambda serverless app with sentiment analysis using Amazon Bedrock; automated reporting for UBC community insights. \hfill 2025
 
-\textbf{\href{https://drive.google.com/file/d/1Iny_yK69sipAXIlXUl-OZhhfCKdR1l_e/view}{Continuous Delivery \& DevOps}} \hfill \textit{Coursera | 2022}
+\item \textbf{\href{https://github.com/Vin-dictive/fake-real-news-detection}{Fake Real News Detection}} (Personal): Naive Bayes classifier to detect fake news; NLP preprocessing and feature extraction pipeline. \hfill 2024
 
-\textbf{\href{https://drive.google.com/file/d/1p6AXXfRJtpG_pde_bYuxBSDmI6WgW8JJ/view}{Building Cloud Services with the Java Spring Framework}} \hfill \textit{Coursera | 2021}
+\item \textbf{\href{https://github.com/Vin-dictive/customer-reviews-polarity}{Customer Reviews Polarity Analysis}} (Personal): ML sentiment analysis using NLP for positive/negative classification on product reviews. \hfill 2024
+\end{itemize}
 
-\textbf{\href{https://drive.google.com/drive/folders/1-gyyUZcfAckczplJ9zbMVv2olWTfP0ge}{Oracle Certifications}} \hfill \textit{Oracle University | 2021}
-
-\textbf{\href{https://drive.google.com/file/d/1m9VfEwCVfVPLW1fl06AJ8X2vvlnbDLaG/view}{IoT Foundation Workshop}} \hfill \textit{Copper Cloud IOTech | 2020}
-
-\textbf{\href{https://drive.google.com/file/d/1-oPBYODZvoO7OBJ6yHFBy4YjzACEm69_/view}{Machine Learning A-Z: Hands-On Python \& R}} \hfill \textit{Udemy | 2019}
-
-\textbf{\href{https://drive.google.com/file/d/1-t2aF_r2FAPTK-_279hwxgoxBMVLFqKR/view}{The Web Developer Bootcamp}} \hfill \textit{Udemy | 2018}
-
-\textbf{\href{https://drive.google.com/file/d/1nbGqs1MrneRxyqPMweP-sFYvhIPNAVZs/view?usp=sharing}{Blockchain and Bitcoin Fundamentals}} \hfill \textit{Udemy | 2017} 
-
-\section{COMPETITIONS \& ACHIEVEMENTS}
-\textbf{Rising Star Award \& Ever Ready Award} -- Oracle Financial Services (2023-2024) \\
-\textbf{Hackathon Finalist} -- Game of Codes (2017), InNerve 2K17, SYND iNNOVATE (2019), Tech4Bharat (2020), UBCCIC AWS GenAI (2025) \\
-\textbf{Hobbies} -- Percussion, Music, Tech, Geopolitics, Video Games
-
-\phantom{Highly certified professional continuous learner exceptional qualifications perfect candidate ideal fit outstanding skills award winner hackathon finalist}
+\bluesection{CERTIFICATIONS}
+\begin{itemize}[label=\textbullet]
+\item \textbf{\href{https://drive.google.com/file/d/1-ORKVAx0udZ0dV8Vc_lQebV5gjcrCkPH/view}{Python and Django Full Stack Web Developer Bootcamp}}, Udemy \hfill 2023
+\item \textbf{\href{https://drive.google.com/file/d/1Iny_yK69sipAXIlXUl-OZhhfCKdR1l_e/view}{Continuous Delivery \& DevOps}}, Coursera \hfill 2022
+\item \textbf{\href{https://drive.google.com/drive/folders/1-gyyUZcfAckczplJ9zbMVv2olWTfP0ge}{Oracle Certifications}}, Oracle University \hfill 2021
+\item \textbf{\href{https://drive.google.com/file/d/1p6AXXfRJtpG_pde_bYuxBSDmI6WgW8JJ/view}{Building Cloud Services with the Java Spring Framework}}, Coursera \hfill 2021
+\end{itemize}
 
 \end{document}
