@@ -7,9 +7,6 @@
 *.fls
 *.synctex.gz
 
-# PDF output (optional - remove if you want to track PDFs)
-*.pdf
-
 # OS files
 .DS_Store
 Thumbs.db
