@@ -1,113 +1,159 @@
-\documentclass[10pt,a4paper]{article}
-\usepackage[left=0.5in,right=0.5in,top=0.4in,bottom=0.4in]{geometry}
+\documentclass[10pt, letterpaper]{article}
+
+% Packages
+\usepackage[top=1.5cm, bottom=1.5cm, left=1.8cm, right=1.8cm]{geometry}
+\usepackage{hyperref}
+\usepackage{fontenc}
 \usepackage{enumitem}
 \usepackage{titlesec}
-\usepackage{hyperref}
-\hypersetup{
-    colorlinks=false,
-    pdfborder={0 0 0}
-}
 \usepackage{xcolor}
-\usepackage{tabularx}
-\usepackage{helvet}
-\renewcommand{\familydefault}{\sfdefault}
+\usepackage{parskip}
 
+% Colors
+\definecolor{accent}{RGB}{30, 100, 200}
+\definecolor{lightgray}{RGB}{100, 100, 100}
+
+% Hyperlink style
+\hypersetup{
+    colorlinks=true,
+    urlcolor=accent,
+    linkcolor=accent
+}
+
+% Section formatting
+\titleformat{\section}
+  {\large\bfseries\color{accent}}
+  {}{0em}{}
+  [\color{accent}\titlerule]
+\titlespacing{\section}{0pt}{10pt}{6pt}
+
+% No page numbers
 \pagestyle{empty}
+
+% Remove paragraph indent
 \setlength{\parindent}{0pt}
 
-\titleformat{\section}{\normalsize\bfseries}{}{0em}{}
-\newcommand{\bluesection}[1]{\par\vspace{6pt}\noindent\textbf{\normalsize\color{blue!55}#1}\par\vspace{-6pt}\textcolor{blue!55}{\rule{\linewidth}{0.4pt}}}
+% Custom commands
+\newcommand{\cventry}[4]{
+  \textbf{#1} \hfill \textcolor{lightgray}{#3} \\
+  \textit{\textcolor{lightgray}{#2}} \hfill \textcolor{lightgray}{#4} \\
+}
 
-\setlist{leftmargin=*}
-\setlist[itemize]{label=\textbullet}
-\setlist[itemize,2]{topsep=0pt}
-
+\newcommand{\cveducation}[5]{
+  \textbf{#1} \hfill \textcolor{lightgray}{#3} \\
+  \textit{#2} \hfill \textcolor{lightgray}{#4} \\
+  \textcolor{lightgray}{\small #5} \\
+}
 
 \begin{document}
 
-% Header: address (left) | name + links (center) | phone + email (right)
-\noindent
-\begin{tabularx}{\linewidth}{@{}p{0.25\linewidth}c@{\hspace{0.1\linewidth}}p{0.25\linewidth}@{}}
-\begin{minipage}[t]{\linewidth}
-Vancouver\\
-BC, Canada
-\end{minipage} &
-\begin{minipage}[c]{0.35\linewidth}
-\centering
-\textbf{\LARGE VINAY VALSON}\\
-\href{https://vin-dictive.github.io}{Portfolio} | \href{https://linkedin.com/in/vinay-valson}{LinkedIn} | \href{https://github.com/Vin-dictive}{GitHub} | \href{https://www.kaggle.com/vvalson}{Kaggle}
-\end{minipage} &
-\begin{minipage}[t]{\linewidth}
-\raggedleft
-+1 263 9999870\\
-\href{mailto:vinay.valson@gmail.com}{vinay.valson@gmail.com}
-\end{minipage} \\
-\end{tabularx}
+%% ---- HEADER ----
+\begin{center}
+  {\Huge\bfseries Janice Agyeiwaa Owusu} \\[6pt]
+  Vancouver, BC \quad|\quad
+  \href{mailto:owusujanice799@gmail.com}{owusujanice799@gmail.com} \quad|\quad
+  \href{https://linkedin.com/in/janice-agyeiwaa-owusu}{LinkedIn} \quad|\quad
+  \href{https://choco-milo.github.io}{choco-milo.github.io}
+\end{center}
 
-\bluesection{EDUCATION}
-\begin{itemize}[label=\textbullet]
-\item \textbf{\underline{\href{https://drive.google.com/file/d/1Jn_nbdKk7a8jJ3SVO-jBUDCc6Pz92d-K/view?usp=sharing}{Master of Data Science, University of British Columbia, Vancouver}}} \hfill Sept 2025 -- June 2026\\
-Academic Representative | Scholarship | ML, AI, Python, R
+\vspace{4pt}
 
-\item \textbf{\underline{\href{https://drive.google.com/drive/folders/1_kYyl5WIPU3xeUSrKNRUu6LJtFVVvgdc?usp=sharing}{Bachelor of Computer Engineering, Army Institute of Technology, Pune}}} \hfill June 2017 -- June 2021\\
-CGPA: 8.91 | Scholarship | First Class with Distinction
+%% ---- SUMMARY ----
+\section{Professional Summary}
+Geomatics professional completing a Master of Geomatics for Environmental Management (MGEM) at UBC, with expertise in GIS, LiDAR processing, remote sensing, and spatial data analysis. Strong background in field surveying, GPS data collection, and geospatial database management. Proficient in ArcGIS Pro, QGIS, PostGIS, Python, R, and SQL. Passionate about leveraging spatial technology to address environmental challenges including illegal mining and land disputes in Ghana and beyond.
+
+%% ---- EDUCATION ----
+\section{Education}
+
+\cveducation{Master of Geomatics for Environmental Management (MGEM)}{University of British Columbia}{Vancouver, BC, Canada}{Expected April 2026}{Capstone: Multi-temporal airborne LiDAR analysis of forest canopy gap dynamics (2012--2022) | Coursework: Remote Sensing, Spatial Statistics \& Modeling, GIS for Environmental Management, Python \& R Programming}
+
+\cveducation{Bachelor of Science, First Class Honours -- Geomatic Engineering}{Kwame Nkrumah University of Science and Technology (KNUST)}{Kumasi, Ghana}{August 2024}{CGPA: 3.94/4.0 | Top 1\% of 166 students | Thesis: Design and Implementation of a Campus Navigation System at KNUST}
+
+%% ---- EXPERIENCE ----
+\section{Professional Experience}
+
+\cventry{Junior Intelligent Network Operations Analyst}{Telecel Ghana -- Intelligent Network Department}{Accra, Ghana}{Sept 2024 -- July 2025}
+\begin{itemize}[leftmargin=*, noitemsep, topsep=2pt]
+  \item Managed data quality control for telecommunications systems serving 6M+ subscribers
+  \item Developed Python scripts (Paramiko, Pandas) to automate data collection and monitoring, improving efficiency of data management processes
+  \item Processed Call Data Records (CDRs) for 7M+ subscribers using Kafka; contributed to ETL pipeline for customer loyalty platform
+  \item Produced weekly technical reports analysing system performance data
+\end{itemize}
+\vspace{6pt}
+
+\cventry{Data Analyst Intern}{Deep Metrics Inc.}{Missouri, USA (Remote)}{Oct 2022 -- Dec 2022}
+\begin{itemize}[leftmargin=*, noitemsep, topsep=2pt]
+  \item Processed large-scale datasets for computer vision and transportation analytics projects
+  \item Conducted quality assurance on field-collected data and prepared annotated datasets for AI model training
+  \item Contributed to model evaluation pipelines for detecting moving vehicles and pedestrians
+\end{itemize}
+\vspace{6pt}
+
+\cventry{Geomatic Engineering Intern}{Town and Country Planning Department}{Asamankese, Ghana}{Oct 2021 -- Dec 2021}
+\begin{itemize}[leftmargin=*, noitemsep, topsep=2pt]
+  \item Conducted field surveys using GPS and total stations for cadastral mapping and boundary delineation
+  \item Prepared site plans and technical drawings using AutoCAD for municipal planning and infrastructure projects
+  \item Performed spatial analysis of land records to identify encroachment patterns and documentation gaps
+  \item Integrated GPS field data into GIS databases and created maps for land-use planning
 \end{itemize}
 
-\bluesection{TECHNICAL SKILLS}
-\textbf{Programming:} JavaScript, TypeScript, Python, Java, R, SQL \\
-\textbf{Frameworks:} NextJS, ReactJS, Django Rest API, OJET, JAVARX, Springboot, MongoDB, \href{https://mastra.ai/}{Mastra AI Agent} \\
-\textbf{Data Science:} Jupyter, R Studio, Altair, Pandas, NumPy, Scikit-learn, ggplot2, Quarto, Statistics, Pytorch\\
-\textbf{Cloud/DevOps:} Docker, Google Cloud Platform, Amazon Web Services, GitHub Actions, Jenkins, \href{https://railway.app/}{Railway}, \href{https://www.inngest.com/}{Inngest}, Airflow, \href{https://posthog.com/}{Posthog Analytics}, \href{https://clerk.com/}{Clerk Authentication}
+%% ---- PROJECTS ----
+\section{Projects \& Research}
 
-\bluesection{EXPERIENCE}
-\begin{itemize}[label=\textbullet]
-\item \textbf{\underline{\href{https://www.ubc.ca}{Teaching Assistant, University of British Columbia, Vancouver}}} \hfill Jan 2026 -- Apr 2026
-\begin{itemize}[label=\textendash]
-\item Delivering instruction and support for \href{https://cs.ubc.ca}{CPSC436C Cloud Computing} to improve student comprehension of Software Engineering and GCP/AWS deployment patterns and designs.
+\textbf{Forest Canopy Gap Dynamics Analysis using Airborne LiDAR} \hfill \textcolor{lightgray}{Dec 2025 -- Feb 2026} \\
+\textit{University of British Columbia}
+\begin{itemize}[leftmargin=*, noitemsep, topsep=2pt]
+  \item Processed multi-temporal airborne LiDAR point cloud data (2012--2022) to assess forest structure changes
+  \item Created DEMs and Canopy Height Models using R-based geospatial analysis workflows and spatial statistics
+  \item Conducted data quality control on remote sensing datasets and documented processing methodologies
+\end{itemize}
+\vspace{6pt}
+
+\textbf{Campus Navigation System} \hfill \textcolor{lightgray}{May 2024 -- Aug 2024} \\
+\textit{Kwame Nkrumah University of Science and Technology} \hfill \href{https://findmyclassroomknust.netlify.app/map}{\small findmyclassroomknust.netlify.app}
+\begin{itemize}[leftmargin=*, noitemsep, topsep=2pt]
+  \item Co-developed web-based GIS navigation application serving 85,000+ users with real-time routing capabilities
+  \item Managed spatial database of building locations, road networks, and points of interest
+  \item Conducted extensive GPS field data collection and integrated geocoded data into the system
+\end{itemize}
+\vspace{6pt}
+
+\textbf{Community Land Documentation \& GPS Training Initiative} \hfill \textcolor{lightgray}{Sept 2024} \\
+\textit{Town and Country Planning Department, Asamankese}
+\begin{itemize}[leftmargin=*, noitemsep, topsep=2pt]
+  \item Coordinated workshops training 100+ community members on GPS navigation and spatial data collection
+  \item Created cadastral maps from field-collected GPS data to resolve approximately 10 reported land dispute cases
 \end{itemize}
 
-\item \textbf{\underline{\href{https://app.volentia.ca}{Freelance Developer, Volentia Healthcare Services, Vancouver}}} \hfill Jan 2026 -- Feb 2026
-\begin{itemize}[label=\textendash]
-\item Built and deployed a healthcare web application using \href{https://nextjs.org}{Next.js}, \href{https://postgresql.org}{PostgreSQL}, and \href{https://railway.app}{Railway} to enable client operations; delivered within 2-week timeline.
+%% ---- SKILLS ----
+\section{Technical Skills}
+
+\begin{itemize}[leftmargin=*, noitemsep, topsep=2pt]
+  \item \textbf{GIS Software:} ArcGIS Pro, QGIS, ArcGIS Online, PostGIS, Leaflet, OpenLayers
+  \item \textbf{Remote Sensing \& LiDAR:} Airborne LiDAR processing, aerial imagery analysis, satellite imagery, DEM/CHM creation, Drone2Map
+  \item \textbf{Programming:} Python (GDAL, GeoPandas, Pandas, Rasterio), R (spatial analysis), SQL, JavaScript
+  \item \textbf{Database Management:} PostgreSQL, PostGIS, MongoDB, spatial databases, data quality control
+  \item \textbf{Field Technologies:} GPS/GNSS, Total Stations, cadastral mapping, field data collection
+  \item \textbf{Other Tools:} FME, AutoCAD, Git, Microsoft Office, LaTeX, Linux
 \end{itemize}
 
-\item \textbf{\underline{\href{https://www.bluerabbit.ai/}{Senior Software Engineer, Blue Rabbit Group Ltd., Hong Kong/EU/India}}} \hfill Apr 2024 -- Nov 2025
-\begin{itemize}[label=\textendash]
-\item Designed and built ETL pipelines for AI-driven portfolio management to support automated trading decisions and asset rebalancing across Django, React services, Fastify. Website data analytics using Posthog for A/B testing.
-\item Developed crypto market data analysis AI and asset-risk frameworks using Python, Typescript and PostgreSQL/Timescale with sub-second query latency for real-time dashboards, client live interaction.
-\item Implemented data ingestion and event-driven workflows with \href{https://inngest.com}{Inngest} and \href{https://mastra.ai}{Mastra AI} to reduce manual processing; integrated \href{https://posthog.com}{Posthog} analytics for user behaviour tracking.
+%% ---- CERTIFICATIONS ----
+\section{Certifications}
+
+\begin{itemize}[leftmargin=*, noitemsep, topsep=2pt]
+  \item ESRI Training: Geographic Information Systems, ArcGIS Pro, Remote Sensing (2025)
+  \item FME Academy: Integrate Data with the FME Platform (2025)
+  \item Innovation for African Universities Training -- IAU (2023)
 \end{itemize}
 
-\item \textbf{\underline{\href{https://drive.google.com/drive/folders/1-jgHIOObUBN6xGD65sRVC2eJtKNsAaJ6?usp=sharing}{Associate -- Staff Consultant, Oracle Financial Services, Bangalore/Hong Kong}}} \hfill Aug 2021 -- Apr 2024
-\begin{itemize}[label=\textendash]
-\item Led onsite deployment in Hong Kong for Oracle Banking Digital Experience (OBDX); designed Fraud Detection and Foreign Exchange Dashboard components using JAVARX, OJET, REST APIs and Jenkins.
-\item Implemented Open API and access management modules for multi-tenant banking; received Rising Star Award and Ever Ready Award; mentored 3+ new team members.
-\end{itemize}
+%% ---- AWARDS ----
+\section{Awards \& Leadership}
 
-\item \textbf{\underline{\href{https://drive.google.com/file/d/19T_XX_sB5litKYkmIuztP1d5P5n1Hi9_/view?usp=sharing}{Software Developer Intern, Accops Systems, Pune, India}}} \hfill Jan 2020 -- July 2020
-\begin{itemize}[label=\textendash]
-\item Ubuntu Bookmark widget using Gnome Toolkit, Chrome extension, and Electron for cross-platform deployment.
-\item Tested and debugged Deal Management web application using MEAN stack.
-\end{itemize}
-\end{itemize}
-
-\bluesection{MAJOR ACADEMIC PROJECTS}
-\begin{itemize}[label=\textbullet]
-\item \textbf{\href{https://github.com/UBC-MDS/imitation_game}{Imitation Game}} (Academic): Python utility for symmetric and asymmetric encryption; high-level interface for shared-secret and public-key cryptography. \hfill 2025
-
-\item \textbf{\href{https://github.com/Vin-dictive/ubc-reddit-reporter}{UBC Reddit Reporter}} (Hackathon): AWS Lambda serverless app with sentiment analysis using Amazon Bedrock; automated reporting for UBC community insights. \hfill 2025
-
-\item \textbf{\href{https://github.com/Vin-dictive/fake-real-news-detection}{Fake Real News Detection}} (Personal): Naive Bayes classifier to detect fake news; NLP preprocessing and feature extraction pipeline. \hfill 2024
-
-\item \textbf{\href{https://github.com/Vin-dictive/customer-reviews-polarity}{Customer Reviews Polarity Analysis}} (Personal): ML sentiment analysis using NLP for positive/negative classification on product reviews. \hfill 2024
-\end{itemize}
-
-\bluesection{CERTIFICATIONS}
-\begin{itemize}[label=\textbullet]
-\item \textbf{\href{https://drive.google.com/file/d/1-ORKVAx0udZ0dV8Vc_lQebV5gjcrCkPH/view}{Python and Django Full Stack Web Developer Bootcamp}}, Udemy \hfill 2023
-\item \textbf{\href{https://drive.google.com/file/d/1Iny_yK69sipAXIlXUl-OZhhfCKdR1l_e/view}{Continuous Delivery \& DevOps}}, Coursera \hfill 2022
-\item \textbf{\href{https://drive.google.com/drive/folders/1-gyyUZcfAckczplJ9zbMVv2olWTfP0ge}{Oracle Certifications}}, Oracle University \hfill 2021
-\item \textbf{\href{https://drive.google.com/file/d/1p6AXXfRJtpG_pde_bYuxBSDmI6WgW8JJ/view}{Building Cloud Services with the Java Spring Framework}}, Coursera \hfill 2021
+\begin{itemize}[leftmargin=*, noitemsep, topsep=2pt]
+  \item \textbf{Female Engineering Students Sponsorship Program} -- Telecel Ghana (2024): Awarded to top 10 female engineering students across top 5 universities in Ghana
+  \item \textbf{Best Student Award} -- College of Engineering, KNUST (2023): Top scorer in a class of 154 students
+  \item \textbf{Excellent Student Award} -- College of Engineering, KNUST (2023): Awarded to students with CWA of 75 and above
+  \item \textbf{Organizing Secretary}, Association of Geomatic Engineering Students (AGES) Programmers Club, KNUST (2023)
 \end{itemize}
 
 \end{document}
